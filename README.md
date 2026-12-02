@@ -29,10 +29,10 @@ Used SQL and Power BI to analyse sales performance, customer purchasing behaviou
 
 ### 🎯 Currently Learning
 
-- Python for Data Analytics
-- Pandas and NumPy
-- Advanced SQL and DAX
-- Data Analytics Portfolio Development
+- Applying Python, Pandas, and NumPy to real-world datasets
+- Advanced SQL queries and DAX calculations
+- Exploratory Data Analysis (EDA) and statistical analysis
+- Data storytelling and dashboard optimization
 
 ### 📫 Connect With Me
 
