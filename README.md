@@ -9,7 +9,7 @@ I hold a Bachelor's Degree in Engineering and have pursued Master's research in 
 ### 🛠️ Technical Skills
 
 - **Data Analysis:** Microsoft Excel, SQL, Python
-- **Data Visualization:** Power BI, DAX
+- **Data Visualization:** Power BI, DAX, Matplotlib, Seaborn
 - **Python Libraries:** Pandas, NumPy
 - **Other:** Data Cleaning, Data Validation, Dashboard Development, Exploratory Data Analysis
 
@@ -19,13 +19,25 @@ I hold a Bachelor's Degree in Engineering and have pursued Master's research in 
 
 Analysed supply chain delivery performance using Excel and Power BI, identifying delivery delays and opportunities for operational improvements.
 
+**Tools:** Microsoft Excel, Power BI, DAX
+
 [View Project](https://github.com/mohamadfikkri/Supply-Chain-Delivery-Analysis)
 
 **2. Brazilian E-Commerce Sales Analysis**
 
 Used SQL and Power BI to analyse sales performance, customer purchasing behaviour, and product category contributions.
 
+**Tools:** SQL, Power BI, DAX
+
 [View Project](https://github.com/mohamadfikkri/Brazilian-Ecommerce-Sales-Analysis)
+
+**3. Credit Card Fraud Analysis**
+
+Conducted an end-to-end fraud analysis using MySQL and Python, covering data validation, exploratory data analysis, statistical analysis, and visualization. Identified fraud patterns across transaction amounts and elapsed time periods, highlighting differences between fraud frequency and potential financial exposure.
+
+**Tools:** MySQL, Python, Pandas, NumPy, Matplotlib, Seaborn
+
+[View Project](https://github.com/mohamadfikkri/Credit-Card-Fraud-Analysis)
 
 ### 🎯 Currently Learning
 
