@@ -1,35 +1,42 @@
 # Hi, I'm Mohamad Fikkri Sarif 👋
 
-### Aspiring Data Analyst | Engineering Background | Turning Data into Actionable Insights
+### Data Analyst | Engineering Background | Turning Data into Actionable Insights
 
-I'm an engineering professional transitioning into Data Analytics, with a strong interest in using data to solve business problems, improve operational efficiency, and support informed decision-making.
+I'm an engineering professional transitioning into Data Analytics, with experience in operational processes, technical problem-solving, and data-driven analysis.
 
-I hold a Bachelor's Degree in Engineering and have pursued Master's research in Electrical Engineering. I have also completed the Google Data Analytics Professional Certificate.
+I combine my engineering background with practical skills in **SQL, Python, Excel, and Power BI** to explore datasets, identify patterns, develop dashboards, and communicate actionable insights that support informed business decisions.
+
+I hold a Bachelor's Degree in Engineering, have pursued Master's research in Electrical Engineering, and have completed the **Google Data Analytics Professional Certificate**.
 
 ### 🛠️ Technical Skills
 
-- **Data Analysis:** Microsoft Excel, SQL, Python
+- **Data Analysis:** Microsoft Excel, MySQL, Python
 - **Data Visualization:** Power BI, DAX, Matplotlib, Seaborn
 - **Python Libraries:** Pandas, NumPy
-- **Other:** Data Cleaning, Data Validation, Dashboard Development, Exploratory Data Analysis
+- **Data Analytics Techniques:** Data Cleaning, Data Validation, Exploratory Data Analysis (EDA), Statistical Analysis
+- **Business Intelligence:** Dashboard Development, KPI Monitoring, Business Reporting
 
 ### 📊 Featured Projects
 
 **1. Supply Chain Delivery Performance Analysis**
 
-Analysed supply chain delivery performance using Excel and Power BI, identifying delivery delays and opportunities for operational improvements.
+Analysed supply chain delivery performance using Excel and Power BI, identifying delivery delays, evaluating shipping-mode performance, and highlighting opportunities for operational improvements.
 
 **Tools:** Microsoft Excel, Power BI, DAX
 
 [View Project](https://github.com/mohamadfikkri/Supply-Chain-Delivery-Analysis)
 
+---
+
 **2. Brazilian E-Commerce Sales Analysis**
 
-Used SQL and Power BI to analyse sales performance, customer purchasing behaviour, and product category contributions.
+Used SQL and Power BI to analyse sales performance, customer purchasing behaviour, and product category contributions. Developed an interactive dashboard to communicate key business insights.
 
-**Tools:** SQL, Power BI, DAX
+**Tools:** MySQL, Power BI, DAX
 
 [View Project](https://github.com/mohamadfikkri/Brazilian-Ecommerce-Sales-Analysis)
+
+---
 
 **3. Credit Card Fraud Analysis**
 
@@ -39,13 +46,18 @@ Conducted an end-to-end fraud analysis using MySQL and Python, covering data val
 
 [View Project](https://github.com/mohamadfikkri/Credit-Card-Fraud-Analysis)
 
-### 🎯 Currently Learning
+### 🎯 Currently Developing
 
-- Applying Python, Pandas, and NumPy to real-world datasets
-- Advanced SQL queries and DAX calculations
-- Exploratory Data Analysis (EDA) and statistical analysis
-- Data storytelling and dashboard optimization
+- Advanced SQL querying and analytical problem-solving
+- Python-based exploratory and statistical data analysis
+- Data storytelling and effective visualization
+- Business intelligence and dashboard optimization
 
 ### 📫 Connect With Me
 
-Explore my projects and analytical work here on GitHub.
+I'm open to opportunities in **Data Analytics, Business Intelligence, and related analytical roles**.
+
+- **GitHub:** [mohamadfikkri](https://github.com/mohamadfikkri)
+- **LinkedIn:** [Mohamad Fikkri Sarif](https://www.linkedin.com/in/mohamad-fikkri-bin-mohamad-sarif-498598246)
+
+I'm always interested in learning, collaborating, and applying data analytics to solve real-world business problems.
